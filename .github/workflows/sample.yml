@@ -1,4 +1,4 @@
-name: D2 blank legacy
+name: D2 blank current
 on:
   push:
     branches: [d2-proof-v2, d2-other-v2]
@@ -12,4 +12,4 @@ jobs:
       deployment: false
     steps:
       - name: Synthetic observation
-        run: echo D2_BLANK_legacy
+        run: echo D2_BLANK_current

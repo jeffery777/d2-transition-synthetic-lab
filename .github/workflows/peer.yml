@@ -1,0 +1,15 @@
+name: D2 blank peer
+on:
+  push:
+    branches: [d2-proof-v2, d2-other-v2]
+permissions: {}
+jobs:
+  marker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    environment:
+      name: d2-null-v2
+      deployment: false
+    steps:
+      - name: Synthetic observation
+        run: echo D2_BLANK_peer
